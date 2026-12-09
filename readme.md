@@ -38,3 +38,6 @@
 ## Обработка цифровых изображений
 * [Яндекс Телемост](https://telemost.yandex.ru/j/35498461165329)
 * [Записи занятий](https://www.youtube.com/playlist?list=PLBA_GwlBajYg)
+
+## Семинары КОИ
+* [Zoom](https://us05web.zoom.us/j/85837659799?pwd=YbD1IT3JsbgGtnxunRDjSPyL2bG7aS.1)
